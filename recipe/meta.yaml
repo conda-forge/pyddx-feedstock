@@ -1,5 +1,5 @@
 {% set name = "pyddx" %}
-{% set version = "1.0.0" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/ddsolvation/ddx/archive/v{{ version }}.tar.gz
-  sha256: fb407ab35dd0737dc3eb1c842e4594dadde0b2e534cd7242296eddb7f07627a6
+  sha256: 049ac8c24c7e65262d47946f5f9e0e610d6054e6d17e25a5e5923553640cdf5c
 
 build:
   skip: true  # [win or py<38]
